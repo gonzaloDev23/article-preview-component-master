@@ -1,0 +1,196 @@
+@font-face {
+    font-family: 'Manrope';
+    src: url(Manrope/Manrope-VariableFont_wght.ttf);
+}
+:root{
+    --VeryDarkGrayishBlue: hsl(217, 19%, 35%);
+    --DesaturatedDarkBlue: hsl(214, 17%, 51%);
+    --GrayishBlue: hsl(212, 23%, 69%);
+    --LightGrayishBlue: hsl(210, 46%, 95%);
+    --white: hsl(0, 0%, 100%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    background-color: var(--LightGrayishBlue);
+}
+.card{
+    height: 513px;
+    width: 328px;
+    margin: 73px auto 51px;
+    border-radius: 10px;
+    /* overflow: hidden; */
+    background-color: white;
+    position: relative;
+}
+.card-image{
+    height: 200px;
+    width: 100%;
+    background-image: url(images/drawers.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: -20px;
+    border-radius: 10px 10px 0 0;
+}
+.card-content{
+    padding: 0 35px;
+}
+.card-content-tittle{
+    margin: 35px 0 12px;
+    font-size: 1.25em;
+    font-weight: 700;
+    color: var(--VeryDarkGrayishBlue);
+    line-height: 24px;
+}
+.card-content-description{
+    color: var(--DesaturatedDarkBlue);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 34px;
+    line-height: 21px;
+}
+.card-content-button{
+    position: absolute;
+    border-radius: 50%;
+    border: none;
+    width: 32px;
+    height: 32px;
+    background-color: var(--LightGrayishBlue);
+    right: 35px;
+    bottom: 16px;
+    z-index: 1;
+    transition: 300ms;
+}
+.card-content-button:hover{
+    cursor: pointer;
+    background-color: var(--DesaturatedDarkBlue);
+}
+.card-content-button:hover path{
+    fill: var(--white);
+}
+.card-content-button-show{
+    background-color: var(--DesaturatedDarkBlue);
+}
+
+.card-content-button-path-show{
+    fill: var(--white);
+}
+
+.card-content-profile{
+    height: 42px;
+    display: flex;
+}
+.card-content-profile img{
+    height: 42px;
+    width: 42px;
+    border-radius: 50%;
+}
+.card-content-profile-information{
+    padding-left: 16px;
+}
+.card-content-profile-information-name{
+    color: var(--VeryDarkGrayishBlue);
+    font-weight: 700;
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+.card-content-profile-information-date{
+    color: var(--GrayishBlue);
+    font-weight: 500;
+    font-size: 1em;
+}
+.card-content-social-icons{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 63px;
+    background-color: var(--VeryDarkGrayishBlue);
+    display: none;
+    align-items: center;
+    border-radius: 0 0 10px 10px;
+}
+.show{
+    display: flex;
+}
+.rotate{
+    transform: scale(1.2) rotate(315deg);
+    transition: 300ms;
+}
+.card-content-social-icons-share{
+    text-transform: uppercase;
+    color: var(--GrayishBlue);
+    letter-spacing: 4px;
+    margin-left: 20px;
+    margin-right: 10px;
+    font-weight: 500;
+}
+.card-content-social-icons-icon{
+    margin: 0 8px;
+}
+
+
+
+/*------------------------ FOOTER -------------------*/
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    margin-bottom: 30px;
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+/*----------------------- (745px) --------------------*/
+@media only screen and (min-width:745px){
+    .card{
+        width: 725px;
+        height: 285px;
+        display: flex;
+    }
+    .card-image{
+        height: 100%;
+        background-position-y: 0;
+        background-position-x: -12px;
+    }
+    .card-content{
+        padding: 0 41px;
+    }
+    .card-content-tittle{
+        font-size: 20px;
+        color: var(--VeryDarkGrayishBlue);
+        line-height: 28px;
+    }
+    .card-content-description{
+        margin-bottom: 20px;
+    }
+    .card-content-button{
+        padding-top: 2px;
+        bottom: 35px;
+        right: 55px;
+    }
+    .card-content-social-icons{
+        width: 250px;
+        height: 55px;
+        left: inherit;
+        right: -55px;
+        bottom: 96px;
+        border-radius: 10px;
+    }
+    .card-content-social-icons::after{
+        content: "";
+        border: 12px solid;
+        border-color: var(--VeryDarkGrayishBlue) transparent transparent;
+        position: absolute;
+        top: 100%;
+        left: 112px;
+    }
+    .card-content-social-icons-share{
+        margin-left: 37px;
+    }
+}
